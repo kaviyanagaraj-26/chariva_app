@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../app/responsive.dart';
 import '../models/story_character.dart';
 import '../screens/character_detail_screen.dart';
 import '../state/app_state.dart';
@@ -125,11 +126,7 @@ class _HomeScreenState extends State<HomeScreen> {
                 padding: const EdgeInsets.fromLTRB(16, 0, 16, 24),
                 sliver: SliverLayoutBuilder(
                   builder: (context, constraints) {
-                    final crossAxisCount = constraints.crossAxisExtent >= 900
-                        ? 4
-                        : constraints.crossAxisExtent >= 600
-                            ? 3
-                            : 2;
+                    final crossAxisCount = context.characterGridColumns;
                     return SliverGrid.builder(
                       gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
                         crossAxisCount: crossAxisCount,
