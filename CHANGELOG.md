@@ -4,6 +4,25 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [db10ac1] - 2026-12-25 13:05:17 IST
+
+- **Progression**: `71e9ee6` --> `c1c5e72` --> `db10ac1`
+- **Old Commit Hash**: `71e9ee6`
+- **New Commit Hash**: `db10ac1`
+- **Timestamp (IST)**: `2026-12-25 13:05:17 IST`
+- **Commit Message**: `feat(p2): set up CHARIVA project folder structure`
+
+### Progression Summary
+Moved the Flutter app into CHARIVA/frontend and the captured screenshots into CHARIVA/assets.
+Created CHARIVA/backend, database, assets, images, android, documentation and build directories with .gitkeep tracking.
+Preserved all existing app features and commit history through git rename detection.
+
+### Keylogger Report
+No keylogger session log exists in setup/keylogger/Windows/logs/ for this prompt, so no keystroke comparison is claimed.
+The Visual Studio Desktop development with C++ workload needed to build klog_main.cpp is not installed.
+
+---
+
 ## [71e9ee6] - 2026-12-25 12:58:06 IST
 
 - **Progression**: `b8a3956` --> `667d464` --> `71e9ee6`
