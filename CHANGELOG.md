@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [9b5cf06] - 2026-12-25 12:32:53 IST
+
+- **Progression**: `b0dcb6d` --> `9b5cf06`
+- **Old Commit Hash**: `b0dcb6d`
+- **New Commit Hash**: `9b5cf06`
+- **Timestamp (IST)**: `2026-12-25 12:32:53 IST`
+- **Commit Message**: `docs(plan): add CHARIVA implementation plan and flatten template`
+
+### Progression Summary
+Flattened Common-Template/* into the repository root so Source-Code, apk, assets, setup, opencode.json and CHANGELOG.md sit at the documented paths.
+Added IMPLEMENTATION_PLAN.md defining CHARIVA, a Traditional Story Characters culture and heritage app with Flutter frontend and C++17 backend.
+Planned six milestones M1 through M6 with offline-first JSON catalog, Material 3 light/dark theme, dart:ffi bridge, tests and six screenshots.
+
+### Keylogger Report
+setup/keylogger/Windows/logs/ contains only .gitkeep; no keylogger session log is present for this commit.
+No keylogger report can be derived from a live log, so this entry records the absence plainly rather than inventing keystrokes.
+The Visual Studio Desktop development with C++ workload required to build klog_main.cpp is not installed on this machine.
+
+---
+
 ## [a2b4a70] - 2026-12-10 23:51:22 IST
 
 - **Progression**: `a46535e` --> `57bde24` --> `a2b4a70`
