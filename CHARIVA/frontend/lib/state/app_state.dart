@@ -158,18 +158,29 @@ class AppState extends ChangeNotifier {
     return ['All', ...list];
   }
 
+  static const traditionGroups = ['All', 'Epics', 'Mythology', 'Folklore', 'Regional Traditions'];
+
+  static String traditionGroup(StoryCharacter c) {
+    if (c.culture == 'Ramayana' || c.culture == 'Mahabharata') return 'Epics';
+    if (c.culture == 'Greek Mythology' || c.culture == 'Japanese Mythology') return 'Mythology';
+    if (c.culture == 'West African Folklore') return 'Folklore';
+    return 'Regional Traditions';
+  }
+
   List<StoryCharacter> filterCharacters(String query, String culture,
-      [String category = 'All']) {
+      [String category = 'All', String group = 'All']) {
     final q = query.trim().toLowerCase();
     return characters.where((c) {
       final matchesCulture = culture == 'All' || c.culture == culture;
       final matchesCategory = category == 'All' || c.category == category;
+      final matchesGroup = group == 'All' || traditionGroup(c) == group;
       final storyText = talesForCharacter(c.id).map((t) => '${t.title} ${t.paragraphs.join(' ')}').join(' ');
       final haystack = [
         c.name, c.epithet, c.culture, c.region, c.era, c.category, c.summary,
         c.background, c.moral, c.traits.join(' '), storyText,
       ].join(' ').toLowerCase();
-      return matchesCulture && matchesCategory && (q.isEmpty || haystack.contains(q));
+      return matchesCulture && matchesCategory && matchesGroup &&
+          (q.isEmpty || haystack.contains(q));
     }).toList();
   }
 

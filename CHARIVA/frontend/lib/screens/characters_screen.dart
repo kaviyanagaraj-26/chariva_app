@@ -23,6 +23,7 @@ class _CharactersScreenState extends State<CharactersScreen> {
   final TextEditingController _search = TextEditingController();
   String _culture = 'All';
   String _category = 'All';
+  String _group = 'All';
 
   @override
   void dispose() {
@@ -42,7 +43,7 @@ class _CharactersScreenState extends State<CharactersScreen> {
   @override
   Widget build(BuildContext context) {
     final state = AppState.of(context);
-    final results = state.filterCharacters(_search.text, _culture, _category);
+    final results = state.filterCharacters(_search.text, _culture, _category, _group);
     final theme = Theme.of(context);
 
     return Scaffold(
@@ -104,6 +105,24 @@ class _CharactersScreenState extends State<CharactersScreen> {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
+                        Text('Category Group', style: theme.textTheme.labelLarge),
+                        const SizedBox(height: 6),
+                        SizedBox(
+                          height: 46,
+                          child: ListView.builder(
+                            scrollDirection: Axis.horizontal,
+                            itemCount: AppState.traditionGroups.length,
+                            itemBuilder: (context, index) {
+                              final group = AppState.traditionGroups[index];
+                              return CultureChip(
+                                label: group,
+                                selected: group == _group,
+                                onSelected: (_) => setState(() => _group = group),
+                              );
+                            },
+                          ),
+                        ),
+                        const SizedBox(height: 8),
                         Text('Tradition', style: theme.textTheme.labelLarge),
                         const SizedBox(height: 6),
                         SizedBox(
