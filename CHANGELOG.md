@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [b8a3956] - 2026-12-25 12:50:13 IST
+
+- **Progression**: `41aeff9` --> `d2d89a7` --> `b8a3956`
+- **Old Commit Hash**: `41aeff9`
+- **New Commit Hash**: `b8a3956`
+- **Timestamp (IST)**: `2026-12-25 12:50:13 IST`
+- **Commit Message**: `feat(m1): add CHARIVA catalog data, heritage theme and app shell`
+
+### Progression Summary
+Added 12 traditional story characters, 12 folk tales and 12 quiz questions as offline JSON assets covering Ramayana, Mahabharata, Nusantara, Greek, West African and Japanese traditions.
+Wired AppState to load the catalog and persist favourites and best score with shared_preferences through the CharivaBackend interface.
+Polished the heritage Material 3 light/dark theme and bottom-navigation shell, and captured assets/screenshots/01-home-shell.png from Chrome.
+
+### Keylogger Report
+setup/keylogger/Windows/logs/ contains only .gitkeep; no keylogger log file covers this milestone.
+No keystroke activity can be cited for this commit, and none is invented.
+Building the keylogger remains unavailable without the Visual Studio Desktop development with C++ workload.
+
+---
+
 ## [41aeff9] - 2026-12-25 12:40:34 IST
 
 - **Progression**: `9b5cf06` --> `8be4359` --> `41aeff9`
