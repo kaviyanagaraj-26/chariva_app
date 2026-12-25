@@ -1,11 +1,12 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../state/app_state.dart';
-import '../screens/about_screen.dart';
+import '../screens/characters_screen.dart';
 import '../screens/character_detail_screen.dart';
-import '../screens/favorites_screen.dart';
 import '../screens/home_screen.dart';
+import '../screens/profile_screen.dart';
 import '../screens/quiz_screen.dart';
+import '../screens/saved_screen.dart';
 import '../screens/stories_screen.dart';
 
 class AppShell extends StatefulWidget {
@@ -19,6 +20,15 @@ class AppShell extends StatefulWidget {
 
 class _AppShellState extends State<AppShell> {
   int _index = 0;
+
+  static const _destinations = [
+    NavigationDestination(icon: Icon(Icons.home_outlined), selectedIcon: Icon(Icons.home), label: 'Home'),
+    NavigationDestination(icon: Icon(Icons.person_outline), selectedIcon: Icon(Icons.person), label: 'Characters'),
+    NavigationDestination(icon: Icon(Icons.menu_book_outlined), selectedIcon: Icon(Icons.menu_book), label: 'Stories'),
+    NavigationDestination(icon: Icon(Icons.quiz_outlined), selectedIcon: Icon(Icons.quiz), label: 'Quiz'),
+    NavigationDestination(icon: Icon(Icons.bookmark_border), selectedIcon: Icon(Icons.bookmark), label: 'Saved'),
+    NavigationDestination(icon: Icon(Icons.account_circle_outlined), selectedIcon: Icon(Icons.account_circle), label: 'Profile'),
+  ];
 
   @override
   void initState() {
@@ -36,23 +46,16 @@ class _AppShellState extends State<AppShell> {
     }
   }
 
-  static const _destinations = [
-    NavigationDestination(icon: Icon(Icons.person_outline), selectedIcon: Icon(Icons.person), label: 'Characters'),
-    NavigationDestination(icon: Icon(Icons.menu_book_outlined), selectedIcon: Icon(Icons.menu_book), label: 'Stories'),
-    NavigationDestination(icon: Icon(Icons.quiz_outlined), selectedIcon: Icon(Icons.quiz), label: 'Quiz'),
-    NavigationDestination(icon: Icon(Icons.favorite_border), selectedIcon: Icon(Icons.favorite), label: 'Favorites'),
-    NavigationDestination(icon: Icon(Icons.info_outline), selectedIcon: Icon(Icons.info), label: 'About'),
-  ];
-
   @override
   Widget build(BuildContext context) {
     final state = AppState.of(context);
     final screens = [
-      const HomeScreen(),
+      HomeScreen(onNavigate: (index) => setState(() => _index = index)),
+      const CharactersScreen(),
       const StoriesScreen(),
       const QuizScreen(),
-      const FavoritesScreen(),
-      const AboutScreen(),
+      const SavedScreen(),
+      const ProfileScreen(),
     ];
     return Scaffold(
       body: state.ready

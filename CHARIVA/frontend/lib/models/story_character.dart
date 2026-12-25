@@ -13,6 +13,10 @@ class StoryCharacter {
     required this.accent,
     required this.emblem,
     required this.taleIds,
+    this.background = '',
+    this.culturalSignificance = '',
+    this.interestingFacts = const [],
+    this.image = '',
   });
 
   final String id;
@@ -28,6 +32,10 @@ class StoryCharacter {
   final int accent;
   final String emblem;
   final List<String> taleIds;
+  final String background;
+  final String culturalSignificance;
+  final List<String> interestingFacts;
+  final String image;
 
   factory StoryCharacter.fromJson(Map<String, dynamic> json) {
     return StoryCharacter(
@@ -44,6 +52,12 @@ class StoryCharacter {
       accent: int.parse(json['accent'] as String, radix: 16),
       emblem: json['emblem'] as String,
       taleIds: List<String>.from(json['taleIds'] as List<dynamic>),
+      background: (json['background'] as String?) ?? '',
+      culturalSignificance: (json['culturalSignificance'] as String?) ?? '',
+      interestingFacts: json['interestingFacts'] != null
+          ? List<String>.from(json['interestingFacts'] as List<dynamic>)
+          : const [],
+      image: (json['image'] as String?) ?? '',
     );
   }
 }

@@ -6,6 +6,6 @@ void main() {
   testWidgets('CHARIVA shell renders bottom navigation', (tester) async {
     await tester.pumpWidget(const CharivaApp());
     expect(find.text('Characters'), findsOneWidget);
-    expect(find.text('About'), findsOneWidget);
+    expect(find.text('Saved'), findsOneWidget);
   });
 }

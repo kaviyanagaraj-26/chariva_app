@@ -7,6 +7,7 @@ class FolkTale {
     required this.readingMinutes,
     required this.paragraphs,
     required this.moral,
+    this.image = '',
   });
 
   final String id;
@@ -16,6 +17,7 @@ class FolkTale {
   final int readingMinutes;
   final List<String> paragraphs;
   final String moral;
+  final String image;
 
   factory FolkTale.fromJson(Map<String, dynamic> json) {
     return FolkTale(
@@ -26,6 +28,7 @@ class FolkTale {
       readingMinutes: json['readingMinutes'] as int,
       paragraphs: List<String>.from(json['paragraphs'] as List<dynamic>),
       moral: json['moral'] as String,
+      image: (json['image'] as String?) ?? '',
     );
   }
 }
