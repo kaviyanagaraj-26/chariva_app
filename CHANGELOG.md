@@ -4,6 +4,19 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [d036a3b] - 2026-12-25 13:42:54
+- **Progression**: `b58290e` --> `d036a3b`
+- **Old Commit Hash**: `b58290e`
+- **New Commit Hash**: `d036a3b`
+- **Timestamp (IST)**: 2026-12-25 13:42:54
+- **Commit Message**: `feat(p12): add tradition category groups and classification filters`
+### Progression Summary
+Added Epics, Mythology, Folklore and Regional Traditions group classification in AppState.
+Wired a category-group filter row in CharactersScreen alongside culture and classification filters; analyze clean and 8 tests pass.
+### Keylogger Report
+No keylogger session log exists for this prompt; no keystroke activity is claimed.
+---
+
 ## [09698a1] - 2026-12-25 13:40:38
 - **Progression**: `c8f8bfa` --> `09698a1`
 - **Old Commit Hash**: `c8f8bfa`
