@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [71e9ee6] - 2026-12-25 12:58:06 IST
+
+- **Progression**: `b8a3956` --> `667d464` --> `71e9ee6`
+- **Old Commit Hash**: `b8a3956`
+- **New Commit Hash**: `71e9ee6`
+- **Timestamp (IST)**: `2026-12-25 12:58:06 IST`
+- **Commit Message**: `feat(m2): implement searchable character catalog with culture filters`
+
+### Progression Summary
+Replaced the M1 placeholder with a responsive character grid driven by CharivaBackend search and culture filtering.
+Added accent-emblem CharacterCard widgets with favourite toggles and horizontal CultureChip filters above the results.
+Expanded backend unit tests to cover the 12-item catalog, culture sorting, query filtering and quiz scoring; captured assets/screenshots/02-character-catalog.png.
+
+### Keylogger Report
+setup/keylogger/Windows/logs/ contains only .gitkeep; no keylogger session log covers this commit.
+No keystroke comparison is available for this milestone, so none is fabricated.
+The keylogger remains unbuilt because Visual Studio Desktop development with C++ is not installed.
+
+---
+
 ## [b8a3956] - 2026-12-25 12:50:13 IST
 
 - **Progression**: `41aeff9` --> `d2d89a7` --> `b8a3956`
