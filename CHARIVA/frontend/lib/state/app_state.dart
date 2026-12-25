@@ -220,6 +220,13 @@ class AppState extends ChangeNotifier {
       .take(6)
       .toList();
 
+  List<StoryCharacter> get favoriteCharacters => characters
+      .where((character) => favorites.contains(character.id))
+      .toList();
+
+  List<FolkTale> get bookmarkedTales =>
+      tales.where((tale) => bookmarks.contains(tale.id)).toList();
+
   bool isFavorite(String id) => favorites.contains(id);
   bool isBookmarked(String id) => bookmarks.contains(id);
 
@@ -244,6 +251,10 @@ class AppState extends ChangeNotifier {
     await _save(_recentKey, json.encode(recentlyViewed));
     _fireApi((api) => api.post('/api/recent', {'profile': 'guest', 'character_id': characterId}));
     _addActivity('view', characterId, 'Viewed character profile');
+  }
+
+  Future<void> recordTaleRead(String storyId) async {
+    _addActivity('read', storyId, 'Read traditional story');
   }
 
   Future<void> toggleFavorite(String id) async {
