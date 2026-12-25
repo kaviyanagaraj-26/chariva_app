@@ -52,13 +52,16 @@ Optional API wiring in the app (offline-first by default): pass `--dart-define=C
 - Backend compiled to `CHARIVA/build/chariva_server.exe`; `/api/health` and `/api/characters?culture=Ramayana` verified locally on port 8081.
 - Chrome preview verified HTTP 200 at `http://localhost:8080`.
 
+## Screenshots
+
+Captured UI screenshots are in `CHARIVA/assets/` (`01-home-shell.png`, `02-character-catalog.png`, `03-home-preview.png`, `04-character-detail-preview.png`, `05-characters-preview.png`, `05-stories-preview.png`, `05-quiz-preview.png`, `05-saved-preview.png`, `05-profile-preview.png`).
+
 ## APK download link, QR code and production backend URL
 
-Not published: no Android SDK (`flutter doctor` reports Android toolchain unavailable), no `adb`, no built `.apk`, and no hosting account, domain or credentials were provided. Therefore no public HTTPS APK download link, no APK QR code PNG, and no production backend URL are claimed here. No Expo application was developed, so no Expo Go QR applies.
+`flutter build apk --release` succeeded and produced `apk/chariva-1.0.0.apk` (53,564,824 bytes). A LAN-only direct link and QR code PNG (`CHARIVA/images/apk_download_qr.png`) were verified on the local Wi-Fi, but no public HTTPS host, domain or credentials were provided, so no public HTTPS APK link or production backend URL is claimed. No Expo application was developed, so no Expo Go QR applies.
 
-To complete these once credentials and the Android SDK are available:
+To publish publicly:
 
-1. Install Android SDK and run `cd CHARIVA\frontend; flutter build apk --release`, then copy `build\app\outputs\flutter-apk\app-release.apk` to `apk\chariva-1.0.0.apk`.
-2. Configure a production keystore before publishing (release builds currently use the Flutter debug signing config).
-3. Upload the APK to a public HTTPS host, then generate a QR code PNG pointing to that verified APK URL.
-4. Deploy `CHARIVA/backend/chariva_server.exe --public` behind HTTPS and set `CHARIVA_API_URL` to the verified production URL.
+1. Configure a production keystore before publishing (release builds currently use the Flutter debug signing config).
+2. Upload `apk/chariva-1.0.0.apk` to a public HTTPS host and regenerate the QR code PNG with that URL.
+3. Deploy `CHARIVA/backend/chariva_server.exe --public` behind HTTPS and set `CHARIVA_API_URL` to the verified production URL.
