@@ -4,6 +4,25 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [11615d1] - 2026-12-25 13:25:33 IST
+
+- **Progression**: `cb9a983` --> `60abba6` --> `11615d1`
+- **Old Commit Hash**: `cb9a983`
+- **New Commit Hash**: `11615d1`
+- **Timestamp (IST)**: `2026-12-25 13:25:33 IST`
+- **Commit Message**: `feat(p7): build premium CHARIVA home dashboard`
+
+### Progression Summary
+Rebuilt the home screen as a dashboard with navigation cards, featured character carousel, category chips, search entry and recently viewed stories.
+Expanded AppState with offline-first favorites, bookmarks, recently viewed, activities, quiz history, preferences and an optional HTTP ApiClient with 6-tab AppShell navigation.
+Added SVG illustrations for character cards and expanded data models with background, cultural significance, interesting facts and image fields; analyze clean and 8 tests pass.
+
+### Keylogger Report
+No keylogger session log exists for this prompt; no keystroke activity is claimed.
+The keylogger remains unbuilt without the Visual Studio Desktop development with C++ workload.
+
+---
+
 ## [cb9a983] - 2026-12-25 13:19:25 IST
 
 - **Progression**: `9a8a78c` --> `81543e2` --> `cb9a983`
