@@ -4,6 +4,25 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [cb9a983] - 2026-12-25 13:19:25 IST
+
+- **Progression**: `9a8a78c` --> `81543e2` --> `cb9a983`
+- **Old Commit Hash**: `9a8a78c`
+- **New Commit Hash**: `cb9a983`
+- **Timestamp (IST)**: `2026-12-25 13:19:25 IST`
+- **Commit Message**: `feat(p6): add Indian-themed welcome screen with guest access`
+
+### Progression Summary
+Added a welcome screen with Indian cultural illustration, heritage introduction and direct Enter as Guest access with no compulsory registration.
+Generated SVG illustrations in CHARIVA/images and bundled them in the Flutter app using flutter_svg.
+Persisted the welcome-seen flag so returning guests enter directly; analyze is clean and all 8 tests pass.
+
+### Keylogger Report
+No keylogger session log exists for this prompt; no keystroke activity is claimed.
+The keylogger remains unbuilt without the Visual Studio Desktop development with C++ workload.
+
+---
+
 ## [9a8a78c] - 2026-12-25 13:16:31 IST
 
 - **Progression**: `5c0c442` --> `f8d0846` --> `9a8a78c`
