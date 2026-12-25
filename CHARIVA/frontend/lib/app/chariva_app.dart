@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../state/app_state.dart';
@@ -33,7 +34,9 @@ class _CharivaAppState extends State<CharivaApp> {
         theme: CharivaTheme.light,
         darkTheme: CharivaTheme.dark,
         themeMode: ThemeMode.system,
-        home: const AppShell(),
+        home: AppShell(
+          initialCharacterId: kIsWeb ? Uri.base.queryParameters['character'] : null,
+        ),
       ),
     );
   }

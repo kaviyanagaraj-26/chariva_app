@@ -2,13 +2,16 @@ import 'package:material_ui/material_ui.dart';
 
 import '../state/app_state.dart';
 import '../screens/about_screen.dart';
+import '../screens/character_detail_screen.dart';
 import '../screens/favorites_screen.dart';
 import '../screens/home_screen.dart';
 import '../screens/quiz_screen.dart';
 import '../screens/stories_screen.dart';
 
 class AppShell extends StatefulWidget {
-  const AppShell({super.key});
+  const AppShell({super.key, this.initialCharacterId});
+
+  final String? initialCharacterId;
 
   @override
   State<AppShell> createState() => _AppShellState();
@@ -16,6 +19,22 @@ class AppShell extends StatefulWidget {
 
 class _AppShellState extends State<AppShell> {
   int _index = 0;
+
+  @override
+  void initState() {
+    super.initState();
+    final characterId = widget.initialCharacterId;
+    if (characterId != null) {
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (!mounted) return;
+        Navigator.of(context).push(
+          MaterialPageRoute<void>(
+            builder: (_) => CharacterDetailScreen(characterId: characterId),
+          ),
+        );
+      });
+    }
+  }
 
   static const _destinations = [
     NavigationDestination(icon: Icon(Icons.person_outline), selectedIcon: Icon(Icons.person), label: 'Characters'),
