@@ -1,3 +1,6 @@
+import 'dart:async';
+
+import 'package:flutter_svg/flutter_svg.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../screens/tale_reader_screen.dart';
@@ -24,6 +27,7 @@ class CharacterDetailScreen extends StatelessWidget {
         ),
       );
     }
+    unawaited(state.recordView(character.id));
     final tales = state.talesForCharacter(character.id);
     final isFavorite = state.isFavorite(character.id);
     final theme = Theme.of(context);
@@ -61,13 +65,16 @@ class CharacterDetailScreen extends StatelessWidget {
                       mainAxisSize: MainAxisSize.min,
                       children: [
                         Container(
-                          width: 78,
-                          height: 78,
+                          width: 82,
+                          height: 82,
+                          padding: const EdgeInsets.all(8),
                           decoration: BoxDecoration(
                             color: Colors.white.withValues(alpha: 0.18),
                             borderRadius: BorderRadius.circular(22),
                           ),
-                          child: Icon(Icons.auto_stories, size: 38, color: Colors.white),
+                          child: character.image.isNotEmpty
+                              ? SvgPicture.asset('assets/images/${character.image.split('/').last}')
+                              : Icon(Icons.auto_stories, size: 38, color: Colors.white),
                         ),
                         const SizedBox(height: 10),
                         Text(
@@ -105,14 +112,29 @@ class CharacterDetailScreen extends StatelessWidget {
                     ],
                   ),
                   const SizedBox(height: 20),
-                  const SectionHeader(title: 'About'),
+                  const SectionHeader(title: 'Origin & Description'),
                   const SizedBox(height: 8),
                   Card(
                     child: Padding(
                       padding: const EdgeInsets.all(16),
-                      child: Text(
-                        character.summary,
-                        style: theme.textTheme.bodyMedium?.copyWith(height: 1.6),
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Text(
+                            character.summary,
+                            style: theme.textTheme.bodyMedium?.copyWith(height: 1.6),
+                          ),
+                          if (character.background.isNotEmpty) ...[
+                            const SizedBox(height: 12),
+                            Text(
+                              character.background,
+                              style: theme.textTheme.bodyMedium?.copyWith(
+                                color: theme.colorScheme.onSurfaceVariant,
+                                height: 1.6,
+                              ),
+                            ),
+                          ],
+                        ],
                       ),
                     ),
                   ),
