@@ -5,6 +5,7 @@ import 'package:material_ui/material_ui.dart';
 import '../app/responsive.dart';
 import '../models/story_character.dart';
 import '../screens/character_detail_screen.dart';
+import '../screens/search_screen.dart';
 import '../state/app_state.dart';
 import '../widgets/character_card.dart';
 import '../widgets/culture_chip.dart';
@@ -48,6 +49,13 @@ class _CharactersScreenState extends State<CharactersScreen> {
       appBar: AppBar(
         title: const Text('Traditional Characters'),
         actions: [
+          IconButton(
+            icon: const Icon(Icons.search),
+            tooltip: 'Full search',
+            onPressed: () => Navigator.of(context).push(
+              MaterialPageRoute<void>(builder: (_) => const SearchScreen()),
+            ),
+          ),
           Padding(
             padding: const EdgeInsets.only(right: 12),
             child: Center(

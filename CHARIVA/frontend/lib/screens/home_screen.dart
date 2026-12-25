@@ -6,6 +6,7 @@ import 'package:material_ui/material_ui.dart';
 import '../app/responsive.dart';
 import '../models/story_character.dart';
 import '../screens/character_detail_screen.dart';
+import '../screens/search_screen.dart';
 import '../screens/tale_reader_screen.dart';
 import '../state/app_state.dart';
 import '../widgets/hero_banner.dart';
@@ -78,7 +79,12 @@ class _HomeScreenState extends State<HomeScreen> {
                 TextField(
                   controller: _search,
                   onSubmitted: (value) {
-                    if (value.trim().isNotEmpty) widget.onNavigate(1);
+                    if (value.trim().isEmpty) return;
+                    Navigator.of(context).push(
+                      MaterialPageRoute<void>(
+                        builder: (_) => SearchScreen(initialQuery: value.trim()),
+                      ),
+                    );
                   },
                   decoration: InputDecoration(
                     hintText: 'Search characters, origins or stories...',
