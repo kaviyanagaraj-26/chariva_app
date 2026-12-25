@@ -151,6 +151,38 @@ class CharacterDetailScreen extends StatelessWidget {
                             ))
                         .toList(),
                   ),
+                  if (character.culturalSignificance.isNotEmpty) ...[
+                    const SizedBox(height: 20),
+                    const SectionHeader(title: 'Cultural Significance'),
+                    const SizedBox(height: 8),
+                    Card(
+                      child: Padding(
+                        padding: const EdgeInsets.all(16),
+                        child: Text(
+                          character.culturalSignificance,
+                          style: theme.textTheme.bodyMedium?.copyWith(height: 1.6),
+                        ),
+                      ),
+                    ),
+                  ],
+                  if (character.interestingFacts.isNotEmpty) ...[
+                    const SizedBox(height: 20),
+                    const SectionHeader(title: 'Interesting Facts'),
+                    const SizedBox(height: 8),
+                    ...character.interestingFacts.map(
+                      (fact) => Padding(
+                        padding: const EdgeInsets.only(bottom: 6),
+                        child: Row(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Icon(Icons.stars_outlined, size: 18, color: accent),
+                            const SizedBox(width: 8),
+                            Expanded(child: Text(fact, style: theme.textTheme.bodyMedium)),
+                          ],
+                        ),
+                      ),
+                    ),
+                  ],
                   const SizedBox(height: 20),
                   const SectionHeader(title: 'Moral of the story'),
                   const SizedBox(height: 8),
@@ -181,7 +213,7 @@ class CharacterDetailScreen extends StatelessWidget {
                     ),
                   ),
                   const SizedBox(height: 24),
-                  SectionHeader(title: 'Tales', subtitle: '${tales.length} story linked'),
+                  SectionHeader(title: 'Traditional Stories', subtitle: '${tales.length} story linked'),
                   const SizedBox(height: 10),
                   if (tales.isEmpty)
                     const EmptyState(icon: Icons.menu_book_outlined, title: 'No tales yet')
@@ -191,7 +223,13 @@ class CharacterDetailScreen extends StatelessWidget {
                         child: ListTile(
                           leading: Icon(Icons.menu_book_outlined, color: accent),
                           title: Text(tale.title, style: const TextStyle(fontWeight: FontWeight.w700)),
-                          subtitle: Text('${tale.readingMinutes} min read · ${tale.culture}'),
+                          subtitle: Text(
+                            '${tale.readingMinutes} min read · ${tale.culture}'
+                            '${tale.paragraphs.isNotEmpty ? '\nExample: ${tale.paragraphs.first}' : ''}',
+                            maxLines: 2,
+                            overflow: TextOverflow.ellipsis,
+                          ),
+                          isThreeLine: true,
                           trailing: const Icon(Icons.chevron_right),
                           onTap: () => Navigator.of(context).push(
                             MaterialPageRoute<void>(
