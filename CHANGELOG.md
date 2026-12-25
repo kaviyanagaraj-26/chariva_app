@@ -4,6 +4,25 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [0b0d885] - 2026-12-25 13:27:38 IST
+
+- **Progression**: `11615d1` --> `a7bec95` --> `0b0d885`
+- **Old Commit Hash**: `11615d1`
+- **New Commit Hash**: `0b0d885`
+- **Timestamp (IST)**: `2026-12-25 13:27:38 IST`
+- **Commit Message**: `feat(p8): add Traditional Story Characters collection screen`
+
+### Progression Summary
+Implemented the Traditional Story Characters collection with a responsive grid, favorite toggles and detail navigation.
+Included tradition and classification filter rows plus keyword search wired to AppState.filterCharacters.
+Verified with flutter analyze (no issues) and flutter test (8 passing); Chrome preview running at localhost:8080.
+
+### Keylogger Report
+No keylogger session log exists for this prompt; no keystroke activity is claimed.
+The keylogger remains unbuilt without the Visual Studio Desktop development with C++ workload.
+
+---
+
 ## [11615d1] - 2026-12-25 13:25:33 IST
 
 - **Progression**: `cb9a983` --> `60abba6` --> `11615d1`
