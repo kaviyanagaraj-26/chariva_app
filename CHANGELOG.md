@@ -4,6 +4,19 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [160aa87] - 2026-12-25 19:55:21
+- **Progression**: `ab7393f` --> `160aa87`
+- **Old Commit Hash**: `ab7393f`
+- **New Commit Hash**: `160aa87`
+- **Timestamp (IST)**: 2026-12-25 19:55:21
+- **Commit Message**: `docs: add genuine running-app screenshots and GitHub gallery`
+### Progression Summary
+Captured 8 genuine screenshots of the running CHARIVA web app (Home, Characters, Detail, Stories, Reader, Quiz, Saved, Profile) into assets/screenshots/.
+Added a linked Screenshots gallery to README.md and ignored generated APK artifacts; all image links verified present.
+### Keylogger Report
+No keylogger session log exists for this prompt; no keystroke activity is claimed.
+---
+
 ## [822cbf4] - 2026-12-25 17:21:15
 - **Progression**: `b2dede1` --> `822cbf4`
 - **Old Commit Hash**: `b2dede1`
