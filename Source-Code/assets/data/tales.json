@@ -1,1 +1,170 @@
-[]
+[
+  {
+    "id": "tale-hanuman-leap",
+    "title": "The Leap Across the Ocean",
+    "characterId": "hanuman",
+    "culture": "Ramayana",
+    "readingMinutes": 3,
+    "paragraphs": [
+      "When Rama's army reached the southern shore, the wide ocean stood between them and Lanka, where Sita was held captive. No boat could cross the restless waters, and the vanara council fell silent.",
+      "Hanuman, son of the wind, stepped forward. He reminded the assembly that the strength of the wind is given freely to those who serve a righteous cause, and he swelled with devotion until his body towered over the cliffs.",
+      "With a single bound he cleared the sea, dodged the monsters that tried to bar his path, and found Sita beneath an ashoka tree. To prove his trustworthiness he carried back her jewel, and on his return he uprooted a mountain of healing herbs for the wounded.",
+      "The army was saved, but Hanuman asked for no reward. He said that the joy of serving Rama was already more than he could hold."
+    ],
+    "moral": "Devotion gives ordinary beings extraordinary courage."
+  },
+  {
+    "id": "tale-sita-in-lanka",
+    "title": "A Kingdom of Gold, A Heart Unbroken",
+    "characterId": "sita",
+    "culture": "Ramayana",
+    "readingMinutes": 3,
+    "paragraphs": [
+      "Carried away to the golden city of Lanka, Sita refused every jewel and every offer of comfort from Ravana. She chose a quiet corner beneath an ashoka tree and kept her thoughts fixed on Rama.",
+      "Messengers came with threats and with flattery, yet she answered with calm dignity: a tree may be bent by a storm, but its roots do not turn to stone.",
+      "When Hanuman arrived, she gave him a token for Rama and asked only that he be remembered, not rescued by pity. She endured until the army of Ayodhya came and justice was restored.",
+      "Her trial became a legend not because she was helpless, but because she remained wholly herself in a place built to break her."
+    ],
+    "moral": "Inner dignity cannot be taken by force."
+  },
+  {
+    "id": "tale-rama-exile",
+    "title": "The Vow Kept in the Forest",
+    "characterId": "rama",
+    "culture": "Ramayana",
+    "readingMinutes": 3,
+    "paragraphs": [
+      "King Dasharatha had promised his second queen a boon, and the demand was the throne for her son Bharata instead of Rama. Rather than let his father break his word, Rama accepted fourteen years of exile without complaint.",
+      "Sita and Lakshmana walked with him into the Dandaka forest, where they lived on roots and fruit and protected sages from wandering demons. Rama's rule did not end when he left the palace; it followed him into every act of kindness.",
+      "When Ravana abducted Sita, Rama grieved but did not abandon his duty. He forged alliances with the vanaras and faced the demon king in a battle he believed was just.",
+      "Returning to Ayodhya, he governed so gently that the people called his reign a golden age, remembering the prince who kept a vow for the sake of his father's honour."
+    ],
+    "moral": "Integrity means keeping your word even when it costs you a crown."
+  },
+  {
+    "id": "tale-arjuna-choice",
+    "title": "The Archer's Doubt",
+    "characterId": "arjuna",
+    "culture": "Mahabharata",
+    "readingMinutes": 3,
+    "paragraphs": [
+      "On the field of Kurukshetra, Arjuna looked across at his own cousins, teachers and elders and lowered his bow. His hands trembled, and he told Krishna that victory would taste like sorrow.",
+      "Krishna did not mock his grief. Instead he spoke of the eternal self that is neither born nor destroyed, and of the duty that calls a warrior to stand for justice even when the outcome is uncertain.",
+      "Arjuna learned that action done without greed for reward and without fear of blame frees the mind from bondage. He lifted the bow again, not out of hatred, but out of clarity.",
+      "The dialogue that began on a battlefield became a guide for anyone who has ever had to choose between what is easy and what is right."
+    ],
+    "moral": "Do your duty with a steady heart and let go of the need to control the result."
+  },
+  {
+    "id": "tale-krishna-gita",
+    "title": "The Song of the Charioteer",
+    "characterId": "krishna",
+    "culture": "Mahabharata",
+    "readingMinutes": 3,
+    "paragraphs": [
+      "Krishna drove Arjuna's chariot between the two armies, holding the reins while the forgotten teacher within him woke. His counsel wove together duty, devotion and the quiet discipline of the mind.",
+      "He taught that a restless mind is its own enemy, while a steady mind sees the same light in a king and a cowherd, a scholar and a soldier. True knowledge, he said, is humble and never intoxicated by power.",
+      "In the hours before the battle, the divine teacher offered no shortcut and no empty promise, only a path of selfless action and trust.",
+      "Centuries later, those verses are still recited wherever people seek courage to act wisely in a troubled world."
+    ],
+    "moral": "Wisdom is calm, humble and always joined to compassion."
+  },
+  {
+    "id": "tale-draupadi-court",
+    "title": "The Question in the Assembly",
+    "characterId": "draupadi",
+    "culture": "Mahabharata",
+    "readingMinutes": 3,
+    "paragraphs": [
+      "In the great court of Hastinapura, a rigged game of dice left the Pandavas stripped of their kingdom and Draupadi dragged before the assembled elders in a stained garment.",
+      "Turmoil swept the hall, and no elder spoke. Draupadi, trembling but unbroken, asked a simple question: can a man stake what he no longer owns? The lawyers faltered and the room fell silent.",
+      "Her appeal was not a plea for pity but a demand that dharma be applied even to a queen with no army at her back. Krishna answered her faith with a miracle, clothing her with endless fabric as the assembly watched.",
+      "The vow she made that day to braid her hair only when justice was done shaped the course of the war that followed."
+    ],
+    "moral": "One fearless question can expose an entire injustice."
+  },
+  {
+    "id": "tale-hang-tuah-keris",
+    "title": "The Keris and the Oath",
+    "characterId": "hang-tuah",
+    "culture": "Nusantara",
+    "readingMinutes": 3,
+    "paragraphs": [
+      "In the port city of Malacca, disputes among the nobility were settled by the sharp edge of the keris, and Hang Tuah became the most skilled master of the blade in the realm.",
+      "A rival court offered him wealth, titles and a new allegiance if he would abandon the Sultan who had raised him. Hang Tuah declined, saying that a warrior who sells his loyalty has already lost his honour.",
+      "He trained the next generation in discipline and restraint, teaching that the keris is drawn last, never to boast, and sheathed at once when peace returns.",
+      "When he was wrongly sentenced to death, his companion Hang Jebat took up the keris in rebellion; Tuah returned to restore order, grieving the friend he had to face. The episode is still retold in Malay theatre and literature."
+    ],
+    "moral": "Mastery of arms begins with mastery of loyalty and restraint."
+  },
+  {
+    "id": "tale-malin-kundang",
+    "title": "The Mother by the Shore",
+    "characterId": "malin-kundang",
+    "culture": "Nusantara",
+    "readingMinutes": 3,
+    "paragraphs": [
+      "A widow in a Minangkabau village raised her only son alone, selling whatever she could to give him a good life. When he asked to sail with merchants, she packed him rice cakes and blessed his journey with tears.",
+      "Years passed and Malin Kundang returned in a great ship with a proud wife and a crew, but shame made him deny the ragged old woman who called his childhood name at the harbour.",
+      "Heartbroken, she called upon the sea to witness his denial. A storm rose, the ship broke upon the rocks, and the once-proud trader was turned to a stone that still faces the waves near Air Manasih.",
+      "Fishermen point to the formation to this day and tell their children that gratitude is the root from which every fortune grows."
+    ],
+    "moral": "Success that forgets its beginnings turns to stone."
+  },
+  {
+    "id": "tale-timun-mas",
+    "title": "The Four Gifts",
+    "characterId": "timun-mas",
+    "culture": "Nusantara",
+    "readingMinutes": 3,
+    "paragraphs": [
+      "A farmer and his wife longed for a child and helped a giant who had fallen into a trap. In gratitude the giant gave them a golden cucumber, warning them that he would claim the child when she grew up.",
+      "From the cucumber was born Timun Mas, bright and brave. When the giant came to take her, her mother handed her four small parcels and told her to run.",
+      "As the monster closed in, she scattered cucumber seeds that grew into a dense grove, tossed needles that became a forest of thorns, cast salt that stung his eyes, and finally hurled shrimp paste that made him leap into a well in pain.",
+      "She returned home safely, carrying with her the lesson that gratitude and a ready mind can overcome even the largest foe."
+    ],
+    "moral": "Gratitude remembered and wit well used turn danger into escape."
+  },
+  {
+    "id": "tale-athena-olive",
+    "title": "The Gift of the Olive Tree",
+    "characterId": "athena",
+    "culture": "Greek Mythology",
+    "readingMinutes": 3,
+    "paragraphs": [
+      "When the people of a new city asked the gods for a patron, Poseidon struck the ground with his trident and offered a spring of salt water and a warhorse. Athena offered instead a quiet olive tree.",
+      "The citizens wondered at the modest gift until they understood what it promised: shade, fruit, oil for lamps and food, and roots that would hold the hillside for centuries.",
+      "They chose Athena's gift and named their city Athens. Her temple on the acropolis became a house of wisdom, craft and civic counsel, where strategy was honoured above conquest.",
+      "The olive branch carried by her owl remains a sign of peace and thoughtful victory across the world."
+    ],
+    "moral": "Enduring usefulness is a greater victory than a display of power."
+  },
+  {
+    "id": "tale-anansi-stories",
+    "title": "Buying the World's Stories",
+    "characterId": "anansi",
+    "culture": "West African Folklore",
+    "readingMinutes": 3,
+    "paragraphs": [
+      "Long ago all the stories in the world belonged to Nyame, the sky god, and no one else could tell them. Anansi the spider decided that such treasures should belong to everyone.",
+      "Nyame set a seemingly impossible price: the python, the leopard, the hornets and the fairy Mmoatia. Small as he was, Anansi studied each creature's pride and patterned his traps with patience.",
+      "He flattered the python into a noose, tricked the leopard into a pit, lured the hornets into a gourd, and left a doll smeared with sticky sap to capture the fairy. One by one he delivered them to the sky court.",
+      "Nyame honoured the bargain and gave Anansi the stories, which is why tales of wit and wonder are told in every Akan village to this day."
+    ],
+    "moral": "Cleverness and perseverance can bring knowledge within reach of the small."
+  },
+  {
+    "id": "tale-amaterasu-cave",
+    "title": "The Return of the Sun",
+    "characterId": "amaterasu",
+    "culture": "Japanese Mythology",
+    "readingMinutes": 3,
+    "paragraphs": [
+      "When her brother Susanoo scattered chaos across the heavens, Amaterasu, goddess of the sun, withdrew into the Ama-no-Iwato cave and sealed its door with a great rock. The world grew dark and cold.",
+      "The other gods gathered outside and pleaded, then devised a mirthful plan: they hung a shining mirror, decked a tree with jewels, and began a lively dance that made the whole assembly laugh.",
+      "Hearing laughter where she expected sorrow, Amaterasu nudged the rock aside a little and saw her own radiant reflection in the mirror. Curiosity drew her fully out, and the gods quickly sealed the cave behind her.",
+      "Light spilled over the rice fields and mountains once more, and the people celebrated the restoration of harmony between heaven and earth."
+    ],
+    "moral": "Joy, patience and cooperation can bring light back to a divided world."
+  }
+]

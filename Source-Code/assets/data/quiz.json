@@ -1,1 +1,98 @@
-[]
+[
+  {
+    "id": "q1",
+    "prompt": "Which wind-born hero leapt across the ocean to find Sita?",
+    "options": ["Arjuna", "Hanuman", "Hang Tuah", "Anansi"],
+    "answerIndex": 1,
+    "characterId": "hanuman",
+    "explanation": "Hanuman, son of the wind god Vayu, crossed the sea in a single bound during the Ramayana."
+  },
+  {
+    "id": "q2",
+    "prompt": "Where does Sita find strength while held captive in Lanka?",
+    "options": ["In hidden treasure", "In unwavering dignity", "In a secret army", "In a magic bow"],
+    "answerIndex": 1,
+    "characterId": "sita",
+    "explanation": "Sita refuses comfort and threats alike, keeping her dignity and devotion intact."
+  },
+  {
+    "id": "q3",
+    "prompt": "Why did Rama accept fourteen years of exile?",
+    "options": ["To seek a hidden sword", "To honour his father's vow", "To flee Ravana", "To study the stars"],
+    "answerIndex": 1,
+    "characterId": "rama",
+    "explanation": "Rama gave up the throne so King Dasharatha would not break the boon promised to his second queen."
+  },
+  {
+    "id": "q4",
+    "prompt": "What does Krishna teach Arjuna on the field of Kurukshetra?",
+    "options": ["To retreat from duty", "Selfless action without attachment", "To rule the world", "To abandon dialogue"],
+    "answerIndex": 1,
+    "characterId": "arjuna",
+    "explanation": "The Bhagavad Gita teaches action performed for duty rather than for reward or fear."
+  },
+  {
+    "id": "q5",
+    "prompt": "Which character is known as the Divine Teacher and charioteer?",
+    "options": ["Krishna", "Draupadi", "Timun Mas", "Athena"],
+    "answerIndex": 0,
+    "characterId": "krishna",
+    "explanation": "Krishna serves as Arjuna's charioteer and spiritual guide in the Mahabharata."
+  },
+  {
+    "id": "q6",
+    "prompt": "What question did Draupadi raise in the court of Hastinapura?",
+    "options": ["Whether dice were fair", "Whether a man could stake what he no longer owned", "Whether the queen could speak", "Whether the war was won"],
+    "answerIndex": 1,
+    "characterId": "draupadi",
+    "explanation": "Her legal and moral question exposed the injustice of the assembly."
+  },
+  {
+    "id": "q7",
+    "prompt": "Which legendary Malay admiral refused wealth abroad to stay loyal to Malacca?",
+    "options": ["Malin Kundang", "Hang Tuah", "Hanuman", "Rama"],
+    "answerIndex": 1,
+    "characterId": "hang-tuah",
+    "explanation": "Hang Tuah's loyalty to the Sultan of Malacca is central to the Hang Tuah legend."
+  },
+  {
+    "id": "q8",
+    "prompt": "What fate befalls Malin Kundang after he denies his mother?",
+    "options": ["He becomes a king", "He is turned to stone", "He sails to Lanka", "He builds a temple"],
+    "answerIndex": 1,
+    "characterId": "malin-kundang",
+    "explanation": "The Minangkabau tale tells that his arrogance brings a curse turning him to stone."
+  },
+  {
+    "id": "q9",
+    "prompt": "Which four gifts help Timun Mas escape the giant?",
+    "options": ["Seeds, needles, salt and shrimp paste", "A horse, a bow, a crown and a ring", "Rice, gold, silk and a lamp", "A mirror, flute, owls and olive branches"],
+    "answerIndex": 0,
+    "characterId": "timun-mas",
+    "explanation": "The four magical parcels transform into a grove, thorns, stinging salt and a trap for the giant."
+  },
+  {
+    "id": "q10",
+    "prompt": "What gift did Athena offer to the citizens who named their city Athens?",
+    "options": ["A salt spring", "A warhorse", "An olive tree", "A golden ship"],
+    "answerIndex": 2,
+    "characterId": "athena",
+    "explanation": "The olive tree promised lasting food, oil, shade and peace."
+  },
+  {
+    "id": "q11",
+    "prompt": "How does Anansi win all the world's stories from Nyame?",
+    "options": ["By writing them down", "By completing impossible tasks with wit", "By stealing a temple", "By winning a battle"],
+    "answerIndex": 1,
+    "characterId": "anansi",
+    "explanation": "Anansi outwits the python, leopard, hornets and fairy to pay the sky god's price."
+  },
+  {
+    "id": "q12",
+    "prompt": "What lures Amaterasu out of the heavenly cave?",
+    "options": ["A loud thunderstorm", "A mirror and joyful dance", "A golden chariot", "A challenge to battle"],
+    "answerIndex": 1,
+    "characterId": "amaterasu",
+    "explanation": "Her reflection in the mirror and the gods' laughter draw her out, restoring sunlight."
+  }
+]
