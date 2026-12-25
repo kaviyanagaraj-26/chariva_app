@@ -54,7 +54,23 @@ Optional API wiring in the app (offline-first by default): pass `--dart-define=C
 
 ## Screenshots
 
-Captured UI screenshots are in `CHARIVA/assets/` (`01-home-shell.png`, `02-character-catalog.png`, `03-home-preview.png`, `04-character-detail-preview.png`, `05-characters-preview.png`, `05-stories-preview.png`, `05-quiz-preview.png`, `05-saved-preview.png`, `05-profile-preview.png`).
+Genuine captures of the running CHARIVA application (Chrome live preview), saved in `assets/screenshots/`.
+
+| Home | Characters |
+| :---: | :---: |
+| [![Home](assets/screenshots/01-home.png)](assets/screenshots/01-home.png) | [![Characters](assets/screenshots/02-characters.png)](assets/screenshots/02-characters.png) |
+
+| Character Detail | Stories |
+| :---: | :---: |
+| [![Character Detail](assets/screenshots/07-character-detail.png)](assets/screenshots/07-character-detail.png) | [![Stories](assets/screenshots/03-stories.png)](assets/screenshots/03-stories.png) |
+
+| Story Reader | Cultural Quiz |
+| :---: | :---: |
+| [![Story Reader](assets/screenshots/08-story-reader.png)](assets/screenshots/08-story-reader.png) | [![Quiz](assets/screenshots/04-quiz.png)](assets/screenshots/04-quiz.png) |
+
+| Saved Collection | Profile & Settings |
+| :---: | :---: |
+| [![Saved](assets/screenshots/05-saved.png)](assets/screenshots/05-saved.png) | [![Profile](assets/screenshots/06-profile.png)](assets/screenshots/06-profile.png) |
 
 ## APK download link, QR code and production backend URL
 
