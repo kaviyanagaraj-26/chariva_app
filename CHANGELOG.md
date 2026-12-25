@@ -4,6 +4,19 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [f91f241] - 2026-12-25 20:48:16
+- **Progression**: `b044582` --> `f91f241`
+- **Old Commit Hash**: `b044582`
+- **New Commit Hash**: `f91f241`
+- **Timestamp (IST)**: 2026-12-25 20:48:16
+- **Commit Message**: `docs: link three added screenshots in README gallery`
+### Progression Summary
+Added the three user-supplied screenshots (chariva-explore.png, characters&categories.png, epic stories.png) to assets/screenshots/.
+Updated README.md Screenshots section with verified relative links for GitHub rendering.
+### Keylogger Report
+No keylogger session log exists for this prompt; no keystroke activity is claimed.
+---
+
 ## [160aa87] - 2026-12-25 19:55:21
 - **Progression**: `ab7393f` --> `160aa87`
 - **Old Commit Hash**: `ab7393f`
