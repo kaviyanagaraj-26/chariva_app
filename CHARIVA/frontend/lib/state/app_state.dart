@@ -293,16 +293,18 @@ class AppState extends ChangeNotifier {
     final feedback = quizQuestions.map((q) {
       final given = answers[q.id];
       return {
-        'question_id': q.id,
+        'id': q.id,
         'correct': given == q.answerIndex,
         'answer_index': q.answerIndex,
         'explanation': q.explanation,
       };
     }).toList();
+    final percent = total == 0 ? 0 : score * 100 ~/ total;
     final entry = {
       'score': score,
       'total': total,
-      'percent': total == 0 ? 0 : score * 100 ~/ total,
+      'percentage': percent,
+      'percent': percent,
       'taken_at': DateTime.now().toIso8601String(),
     };
     quizHistory = [entry, ...quizHistory].take(20).toList();
@@ -311,7 +313,7 @@ class AppState extends ChangeNotifier {
     unawaited(_save(_scoresKey, json.encode(quizHistory)));
     _addActivity('quiz', '$score/$total', 'Completed quiz');
     _fireApi((api) => api.post('/api/quiz/submit', {'profile': 'guest', 'answers': answers}));
-    return {...entry, 'feedback': feedback};
+    return {...entry, 'results': feedback};
   }
 
   Future<void> updatePreferences({

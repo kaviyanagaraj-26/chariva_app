@@ -1,6 +1,6 @@
-import 'package:material_ui/material_ui.dart';
-
+﻿import 'package:material_ui/material_ui.dart';
 import '../models/story_character.dart';
+import 'heritage_widgets.dart';
 
 class CharacterCard extends StatelessWidget {
   const CharacterCard({
@@ -9,12 +9,14 @@ class CharacterCard extends StatelessWidget {
     required this.onTap,
     this.isFavorite = false,
     this.onFavoriteToggle,
+    this.storyTitle,
   });
 
   final StoryCharacter character;
   final VoidCallback onTap;
   final bool isFavorite;
   final VoidCallback? onFavoriteToggle;
+  final String? storyTitle;
 
   @override
   Widget build(BuildContext context) {
@@ -24,71 +26,64 @@ class CharacterCard extends StatelessWidget {
       clipBehavior: Clip.antiAlias,
       child: InkWell(
         onTap: onTap,
-        borderRadius: BorderRadius.circular(20),
-        child: Padding(
-          padding: const EdgeInsets.all(14),
+        child: Container(
+          decoration: BoxDecoration(
+            gradient: LinearGradient(
+              begin: Alignment.topLeft,
+              end: Alignment.bottomRight,
+              colors: [accent.withValues(alpha: 0.14), theme.cardColor, const Color(0xFFFFF3E0).withValues(alpha: 0.7)],
+            ),
+          ),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Row(
-                children: [
-                  Container(
-                    width: 48,
-                    height: 48,
-                    decoration: BoxDecoration(
-                      color: accent.withValues(alpha: 0.16),
-                      borderRadius: BorderRadius.circular(14),
-                    ),
-                    child: Icon(_iconFor(character.emblem), color: accent, size: 26),
-                  ),
-                  const Spacer(),
-                  if (onFavoriteToggle != null)
-                    IconButton(
-                      onPressed: onFavoriteToggle,
-                      icon: Icon(
-                        isFavorite ? Icons.favorite : Icons.favorite_border,
-                        color: isFavorite ? theme.colorScheme.error : theme.colorScheme.onSurfaceVariant,
-                        size: 20,
+              Expanded(
+                flex: 5,
+                child: Stack(
+                  children: [
+                    Positioned.fill(
+                      child: Container(
+                        decoration: BoxDecoration(
+                          gradient: LinearGradient(colors: [accent.withValues(alpha: 0.28), accent.withValues(alpha: 0.08)], begin: Alignment.topCenter, end: Alignment.bottomCenter),
+                        ),
+                        child: Center(child: Padding(padding: const EdgeInsets.all(10), child: CharacterImage(image: character.image, size: 92))),
                       ),
-                      visualDensity: VisualDensity.compact,
-                      tooltip: isFavorite ? 'Remove from favorites' : 'Add to favorites',
                     ),
-                ],
-              ),
-              const SizedBox(height: 12),
-              Text(
-                character.name,
-                maxLines: 1,
-                overflow: TextOverflow.ellipsis,
-                style: theme.textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w700),
-              ),
-              const SizedBox(height: 2),
-              Text(
-                character.epithet,
-                maxLines: 1,
-                overflow: TextOverflow.ellipsis,
-                style: theme.textTheme.bodySmall?.copyWith(color: accent),
-              ),
-              const SizedBox(height: 10),
-              Container(
-                padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
-                decoration: BoxDecoration(
-                  color: theme.colorScheme.surfaceContainerHighest.withValues(alpha: 0.7),
-                  borderRadius: BorderRadius.circular(8),
-                ),
-                child: Text(
-                  character.culture,
-                  maxLines: 1,
-                  overflow: TextOverflow.ellipsis,
-                  style: theme.textTheme.labelSmall?.copyWith(fontWeight: FontWeight.w600),
+                    Positioned(top: 6, left: 6, child: _pill(context, character.culture, accent)),
+                    if (onFavoriteToggle != null)
+                      Positioned(
+                        top: 2, right: 2,
+                        child: IconButton(
+                          onPressed: onFavoriteToggle,
+                          icon: Icon(isFavorite ? Icons.favorite : Icons.favorite_border, color: isFavorite ? Colors.red.shade700 : Colors.white, size: 22),
+                          style: IconButton.styleFrom(backgroundColor: Colors.black.withValues(alpha: 0.18)),
+                          tooltip: isFavorite ? 'Remove from favorites' : 'Add to favorites',
+                        ),
+                      ),
+                  ],
                 ),
               ),
-              const SizedBox(height: 10),
-              Text(
-                character.summary,
-                maxLines: 3,
-                overflow: TextOverflow.ellipsis,
-                style: theme.textTheme.bodySmall?.copyWith(color: theme.colorScheme.onSurfaceVariant, height: 1.45),
+              Expanded(
+                flex: 4,
+                child: Padding(
+                  padding: const EdgeInsets.fromLTRB(12, 10, 12, 10),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(character.name, maxLines: 1, overflow: TextOverflow.ellipsis, style: theme.textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w800, color: const Color(0xFF5A1A1A))),
+                      const SizedBox(height: 2),
+                      Text(character.epithet, maxLines: 1, overflow: TextOverflow.ellipsis, style: theme.textTheme.bodySmall?.copyWith(color: accent, fontWeight: FontWeight.w600)),
+                      const Spacer(),
+                      Row(
+                        children: [
+                          Icon(Icons.menu_book_rounded, size: 13, color: theme.colorScheme.tertiary),
+                          const SizedBox(width: 4),
+                          Expanded(child: Text(storyTitle ?? character.culture, maxLines: 1, overflow: TextOverflow.ellipsis, style: theme.textTheme.labelSmall?.copyWith(color: theme.colorScheme.onSurfaceVariant))),
+                        ],
+                      ),
+                    ],
+                  ),
+                ),
               ),
             ],
           ),
@@ -96,35 +91,12 @@ class CharacterCard extends StatelessWidget {
       ),
     );
   }
-}
 
-IconData _iconFor(String emblem) {
-  switch (emblem) {
-    case 'bolt':
-      return Icons.flash_on_outlined;
-    case 'lotus':
-      return Icons.spa_outlined;
-    case 'bow':
-      return Icons.architecture_outlined;
-    case 'target':
-      return Icons.my_location_outlined;
-    case 'flute':
-      return Icons.music_note_outlined;
-    case 'crown':
-      return Icons.workspace_premium_outlined;
-    case 'compass':
-      return Icons.explore_outlined;
-    case 'wave':
-      return Icons.water_outlined;
-    case 'leaf':
-      return Icons.eco_outlined;
-    case 'owl':
-      return Icons.visibility_outlined;
-    case 'web':
-      return Icons.hub_outlined;
-    case 'sun':
-      return Icons.wb_sunny_outlined;
-    default:
-      return Icons.auto_stories_outlined;
+  Widget _pill(BuildContext context, String text, Color accent) {
+    return Container(
+      padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+      decoration: BoxDecoration(color: Colors.white.withValues(alpha: 0.92), borderRadius: BorderRadius.circular(10), boxShadow: [BoxShadow(color: accent.withValues(alpha: 0.18), blurRadius: 6)]),
+      child: Text(text, style: TextStyle(fontSize: 9, fontWeight: FontWeight.w700, color: accent)),
+    );
   }
 }
