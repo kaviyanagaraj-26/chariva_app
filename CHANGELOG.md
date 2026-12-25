@@ -4,6 +4,19 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [0da5a51] - 2026-12-25 15:53:45
+- **Progression**: `251630c` --> `0da5a51`
+- **Old Commit Hash**: `251630c`
+- **New Commit Hash**: `0da5a51`
+- **Timestamp (IST)**: 2026-12-25 15:53:45
+- **Commit Message**: `docs: add GitHub-ready README, setup and honest APK/QR status`
+### Progression Summary
+Upgraded CHARIVA UI with heritage backgrounds, illustrations, gradients and enriched Home, Characters, Stories, Quiz and Saved screens, plus profile/quiz fixes.
+Added GitHub-ready README, setup, localhost commands and accurate APK/QR/production URL status; analyze clean and 8/8 tests pass.
+### Keylogger Report
+No keylogger session log exists for this prompt; no keystroke activity is claimed.
+---
+
 ## [4a96697] - 2026-12-25 15:04:28
 - **Progression**: `9b6f8c6` --> `4a96697`
 - **Old Commit Hash**: `9b6f8c6`
