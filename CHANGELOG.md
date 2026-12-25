@@ -4,6 +4,25 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [5c0c442] - 2026-12-25 13:10:21 IST
+
+- **Progression**: `f67c2af` --> `98da269` --> `5c0c442`
+- **Old Commit Hash**: `f67c2af`
+- **New Commit Hash**: `5c0c442`
+- **Timestamp (IST)**: `2026-12-25 13:10:21 IST`
+- **Commit Message**: `feat(p4): implement C++17 REST API backend with SQLite`
+
+### Progression Summary
+Implemented CHARIVA/backend/chariva_server.cpp as a Winsock2 HTTP REST server backed by SQLite with CORS, query filtering and JSON responses.
+Added endpoints for health, characters, stories, categories, cultures, quiz submission with feedback, favorites, bookmarks, activities, recently viewed, scores and preferences.
+Added CMakeLists.txt and build_backend.bat; compiled chariva_server.exe and verified /api/health and /api/characters live.
+
+### Keylogger Report
+No keylogger session log exists for this prompt; no keystroke activity is claimed.
+The Visual Studio Desktop development with C++ workload needed to build klog_main.cpp is not installed.
+
+---
+
 ## [f67c2af] - 2026-12-25 13:06:51 IST
 
 - **Progression**: `db10ac1` --> `408c075` --> `f67c2af`
